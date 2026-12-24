@@ -1,10 +1,10 @@
-# Psychic 5 HW Simulator v1.0
+# Psychic 5 HW Simulator
 
 A hardware-level simulator of the original Jaleco Psychic 5 arcade PCB (1987), developed as an interactive virtual electronics laboratory and diagnostic bench.
 
 ## Download
 
-[Psychic 5 HW Simulator v1.0](https://github.com/chriz74x/psychic5-hw-simulator/releases/tag/v1.0)
+[Download the latest release](https://github.com/chriz74x/psychic5-hw-simulator/releases/latest)
 
 ## Project origin
 
