@@ -28,7 +28,7 @@ The illustrated user guide is included in the distribution packages.
 - **Detachable monitor:** separate native arcade monitor window on macOS and Windows.
 - **New PCB-inspired application icon.**
 
-Signal Flow displays logical connections, not physical copper routes. Animated pulses represent observed PIN-mode transitions.
+Signal Flow traces connections between components across both PCBs and highlights signal activity in PIN mode.
 
 ## Simulation architecture
 
