@@ -6,6 +6,20 @@ A hardware-level simulator of the original Jaleco Psychic 5 arcade PCB (1987), d
 
 [Download the latest release](https://github.com/chriz74x/psychic5-hw-simulator/releases/latest)
 
+## What's new in v1.2
+
+- **Signal Flow:** interactive visualisation of electrical signals across the CPU and VIDEO PCBs, with directional connections and cross-board navigation.
+- **Signal Activity:** visual representation of observed signal transitions in PIN mode.
+- **Follow Signal:** upstream and downstream tracing with configurable depth from 1 to 8 component stages.
+- **Component Logic View:** internal logic gates and functional blocks, with live terminal states and synchronised signal tracing.
+- **Interactive pin actions:** direct access to fault injection, probes and repair from DIP and Logic views.
+- **Simulation timing controls:** real-time execution, slow motion, pause and clock stepping.
+- **Detachable monitor:** independent native arcade monitor window on macOS and Windows.
+- **New application icon:** PCB-inspired artwork integrated into both platform binaries.
+- **Expanded user guide:** step-by-step instructions for circuit inspection, fault injection, signal tracing and simulator controls, included in the distribution packages.
+
+Signal Flow displays logical connections rather than physical copper routing. Animated pulses represent observed PIN-mode transitions. FAST-mode internal pin states may be stale.
+
 ## Project origin
 
 The idea for this project came from a faulty Psychic 5 bootleg PCB in my collection. I wanted to investigate a graphical fault associated with A5 of the foreground graphics EPROM, located at position 5F on the original PCB.
