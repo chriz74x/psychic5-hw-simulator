@@ -8,6 +8,10 @@ A hardware-level simulator of the original Jaleco Psychic 5 arcade PCB (1987), d
 
 ## What's new in v1.2
 
+<a href="https://raw.githubusercontent.com/chriz74x/psychic5-hw-simulator/main/images/v1.2-signal-flow.webp"><img src="https://raw.githubusercontent.com/chriz74x/psychic5-hw-simulator/main/images/v1.2-signal-flow.webp" alt="Psychic 5 HW Simulator v1.2 - Signal Flow, Component Logic View and detached arcade monitor" width="1000"></a>
+
+*Live downstream signal tracing from the 74LS74 clock divider on the VIDEO PCB, with synchronised Component Logic View and a detached arcade monitor running in slow motion.*
+
 - **Signal Flow:** interactive visualisation of electrical signals across the CPU and VIDEO PCBs, with directional connections and cross-board navigation.
 - **Signal Activity:** visual representation of observed signal transitions in PIN mode.
 - **Follow Signal:** upstream and downstream tracing with configurable depth from 1 to 8 component stages.
