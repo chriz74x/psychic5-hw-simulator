@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="310" viewBox="0 0 970 310" role="img"><rect width="100%" height="100%" rx="12" fill="#121c28"/><g font-family="DejaVu Sans, Arial, sans-serif" fill="#f3f6fa">
+<text x="28" y="38" font-size="23" font-weight="bold">Clock generation and division</text>
+<text x="28" y="64" font-size="14" fill="#bac8d5">Verified connections in the model: simplified logical schematic, not PCB routing.</text>
+<g stroke="#506779" stroke-width="2" fill="#1e3040">
+<rect x="28" y="105" width="216" height="117" rx="8"/><rect x="348" y="105" width="238" height="117" rx="8"/><rect x="726" y="105" width="215" height="117" rx="8"/>
+</g>
+<g font-size="16"><text x="44" y="132" font-weight="bold">V_U47 / 74HC04</text><text x="44" y="157">Inverter 6</text><text x="44" y="183">13: input 6A</text><text x="44" y="206">12: output 6Y</text>
+<text x="364" y="132" font-weight="bold">V_U38 / 74LS74</text><text x="364" y="157">D flip-flop 2</text><text x="364" y="182">11: CK2</text><text x="364" y="205">9: Q2</text>
+<text x="742" y="132" font-weight="bold">6 MHz network</text><text x="742" y="157">V.CLK6M</text><text x="742" y="182">V_CN1 pin 20</text><text x="742" y="205">C_CN1 pin 31</text></g>
+<g stroke="#75d9e8" stroke-width="3" fill="none"><path d="M244 169 H348 M337 163 L348 169 L337 175"/><path d="M586 169 H726 M715 163 L726 169 L715 175"/><path d="M480 222 V265 H410 V222 M404 233 L410 222 L416 233"/></g>
+<g font-size="13" fill="#a5e6ee"><text x="296" y="153" text-anchor="middle">12 MHz</text><text x="656" y="153" text-anchor="middle">6 MHz</text><text x="500" y="257">8: /Q2 feeds 12: D2</text><text x="500" y="278">V.DIV_D; toggles Q at clock edges</text></g>
+</g></svg>

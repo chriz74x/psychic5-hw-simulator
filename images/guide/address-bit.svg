@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="300" viewBox="0 0 970 300" role="img"><rect width="100%" height="100%" rx="12" fill="#121c28"/><g font-family="DejaVu Sans, Arial, sans-serif" fill="#f3f6fa">
+<text x="28" y="38" font-size="22" font-weight="bold">Why a stuck address bit changes graphics</text>
+<text x="28" y="64" font-size="14" fill="#bac8d5">Simplified example of address selection in the 27256 EPROM at VIDEO 5F.</text>
+<g font-size="16">
+<text x="28" y="112" font-weight="bold">Requested</text><text x="252" y="112" font-weight="bold">A5</text><text x="380" y="112" font-weight="bold">A5 forced H</text><text x="700" y="112" font-weight="bold">A5 forced L</text>
+<text x="28" y="158">$0000</text><text x="252" y="158" fill="#65a8ff">0</text><text x="380" y="158" fill="#ff777b">$0020</text><text x="700" y="158" fill="#65a8ff">$0000</text>
+<text x="28" y="201">$0020</text><text x="252" y="201" fill="#ff777b">1</text><text x="380" y="201" fill="#ff777b">$0020</text><text x="700" y="201" fill="#65a8ff">$0000</text>
+</g>
+<path d="M28 126 H940 M28 173 H940 M28 216 H940" stroke="#506779" fill="none"/>
+<text x="28" y="251" font-size="15">2^5 = 32 ($20): two addresses can alias to the same location.</text>
+<text x="28" y="274" font-size="13" fill="#bac8d5">The table illustrates binary addressing; it is not a dump of game ROM contents.</text>
+</g></svg>

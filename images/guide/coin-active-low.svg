@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="260" viewBox="0 0 970 260" role="img"><rect width="100%" height="100%" rx="12" fill="#121c28"/><g font-family="DejaVu Sans, Arial, sans-serif" fill="#f3f6fa">
+<text x="28" y="38" font-size="22" font-weight="bold">An active-low cabinet input</text>
+<text x="28" y="64" font-size="14" fill="#bac8d5">Measured logic snapshots at C_U7 pin 14 (6A), INPUT in PIN.</text>
+<g stroke="#526778" fill="#1d3040" stroke-width="1.5"><rect x="30" y="105" width="220" height="66" rx="7"/><rect x="375" y="105" width="220" height="66" rx="7"/><rect x="720" y="105" width="220" height="66" rx="7"/></g>
+<g font-size="17" font-weight="bold"><text x="140" y="130" text-anchor="middle">Released</text><text x="485" y="130" text-anchor="middle">Pressed</text><text x="830" y="130" text-anchor="middle">Released</text><text x="140" y="155" text-anchor="middle" fill="#ff777b">H (1)</text><text x="485" y="155" text-anchor="middle" fill="#65a8ff">L (0)</text><text x="830" y="155" text-anchor="middle" fill="#ff777b">H (1)</text></g>
+<g stroke="#a9bacb" stroke-width="2" fill="none"><path d="M270 138 H355 M345 133 L355 138 L345 143"/><path d="M615 138 H700 M690 133 L700 138 L690 143"/></g>
+<text x="28" y="206" font-size="14">U7.14 receives the signal. U7.13 is a shared-bus output and can be Z until enabled.</text>
+<text x="28" y="230" font-size="13" fill="#bac8d5">This is a sequence of measured states, not a time-calibrated scope capture.</text>
+</g></svg>
